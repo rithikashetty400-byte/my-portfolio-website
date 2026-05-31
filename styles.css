@@ -1781,8 +1781,9 @@ footer .footer-inner > span {
   }
 
   .qualification-card {
+    bottom: 136px;
     right: -4px;
-    top: 80px;
+    top: auto;
   }
 
   .insight-card {
